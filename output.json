@@ -1,0 +1,78 @@
+{
+    "version": "1.1.401",
+    "time": "1758380993507",
+    "generalDiagnostics": [
+        {
+            "file": "/Users/mark.cianfrani/Code/playground/a-more-efficient-pyright/main-with.errors.py",
+            "severity": "error",
+            "message": "Import \"unused_import\" could not be resolved",
+            "range": {
+                "start": {
+                    "line": 2,
+                    "character": 7
+                },
+                "end": {
+                    "line": 2,
+                    "character": 20
+                }
+            },
+            "rule": "reportMissingImports"
+        },
+        {
+            "file": "/Users/mark.cianfrani/Code/playground/a-more-efficient-pyright/main-with.errors.py",
+            "severity": "error",
+            "message": "Type \"Literal[42]\" is not assignable to return type \"str\"\n  \"Literal[42]\" is not assignable to \"str\"",
+            "range": {
+                "start": {
+                    "line": 13,
+                    "character": 11
+                },
+                "end": {
+                    "line": 13,
+                    "character": 13
+                }
+            },
+            "rule": "reportReturnType"
+        },
+        {
+            "file": "/Users/mark.cianfrani/Code/playground/a-more-efficient-pyright/main-with.errors.py",
+            "severity": "error",
+            "message": "Type \"Literal['hello']\" is not assignable to return type \"int\"\n  \"Literal['hello']\" is not assignable to \"int\"",
+            "range": {
+                "start": {
+                    "line": 16,
+                    "character": 11
+                },
+                "end": {
+                    "line": 16,
+                    "character": 18
+                }
+            },
+            "rule": "reportReturnType"
+        },
+        {
+            "file": "/Users/mark.cianfrani/Code/playground/a-more-efficient-pyright/main-with.errors.py",
+            "severity": "error",
+            "message": "Argument of type \"Literal[123]\" cannot be assigned to parameter \"name\" of type \"str\" in function \"greet\"\n  \"Literal[123]\" is not assignable to \"str\"",
+            "range": {
+                "start": {
+                    "line": 22,
+                    "character": 15
+                },
+                "end": {
+                    "line": 22,
+                    "character": 18
+                }
+            },
+            "rule": "reportArgumentType"
+        }
+    ],
+    "summary": {
+        "filesAnalyzed": 2,
+        "errorCount": 4,
+        "warningCount": 0,
+        "informationCount": 0,
+        "timeInSec": 0.17
+    }
+}
+

@@ -1,0 +1,80 @@
+╭────────────────────────────────────────────────────────────────────────╮
+│ ✻ Welcome to Claude Code!                                              │
+│                                                                        │
+│   /help for help, /status for your current setup                       │
+│                                                                        │
+│   cwd: /Users/mark.cianfrani/Code/playground/a-more-efficient-pyright  │
+╰────────────────────────────────────────────────────────────────────────╯
+
+> add a "hello world" print statement to @main.py then run pyright and fix any errors at once using MultiEdit, regardless of whether or not you caused them. Do not use 
+  Any or ignore.
+  ⎿  Read main.py (31 lines)
+
+⏺ I'll add a "hello world" print statement to main.py and then run pyright to fix all errors using MultiEdit.
+
+⏺ Update(main.py)
+  ⎿  Updated main.py with 2 additions    
+       1    from typing import List, Dict
+       2    import unused_import
+       3    
+       4 +  print("hello world")
+       5 +  
+       6    def add(a, b):
+       7        return a + b
+       8    
+
+⏺ Bash(pyright main.py)
+  ⎿  Error: /Users/mark.cianfrani/Code/playground/a-more-efficient-pyright/main.py
+       /Users/mark.cianfrani/Code/playground/a-more-efficient-pyright/main.py:2:8 - error: Import "unused_import" could not be resolved (reportMissingImports)
+       /Users/mark.cianfrani/Code/playground/a-more-efficient-pyright/main.py:13:12 - error: Type "Literal[42]" is not assignable to return type "str"
+         "Literal[42]" is not assignable to "str" (reportReturnType)
+       /Users/mark.cianfrani/Code/playground/a-more-efficient-pyright/main.py:16:12 - error: Type "Literal['hello']" is not assignable to return type "int"
+         "Literal['hello']" is not assignable to "int" (reportReturnType)
+       /Users/mark.cianfrani/Code/playground/a-more-efficient-pyright/main.py:21:16 - error: Argument of type "Literal[123]" cannot be assigned to parameter "name" of type 
+     "str" in function "greet"
+         "Literal[123]" is not assignable to "str" (reportArgumentType)
+     4 errors, 0 warnings, 0 informations
+
+⏺ Update(main.py)
+  ⎿  Updated main.py with 3 additions and 4 removals
+       1    from typing import List, Dict
+       2 -  import unused_import
+       2    
+       3    print("hello world")
+       4    
+     ...
+       10        return data.transform()
+       11    
+       12    def get_name() -> str:
+       13 -      return 42
+       13 +      return "42"
+       14    
+       15    def get_age() -> int:
+       16 -      return "hello"
+       16 +      return 42
+       17    
+       18    def greet(name: str) -> str:
+       19        return f"Hello {name}"
+       20    
+       21 -  result = greet(123)
+       21 +  result = greet("123")
+       22    
+       23    def example():
+       24        unused = "test"
+
+⏺ Bash(pyright main.py)
+  ⎿  0 errors, 0 warnings, 0 informations
+
+⏺ Done. Added "hello world" print statement and fixed all pyright errors.
+
+> /context 
+  ⎿  ⛁ ⛀ ⛁ ⛁ ⛁ ⛁ ⛁ ⛁ ⛀ ⛀   Context Usage
+     ⛀ ⛁ ⛁ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶   claude-sonnet-4-20250514 • 21k/200k tokens (11%)
+     ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ 
+     ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶   ⛁ System prompt: 3.3k tokens (1.7%)
+     ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶   ⛁ System tools: 12.3k tokens (6.2%)
+     ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶   ⛁ MCP tools: 1.2k tokens (0.6%)
+     ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶   ⛁ Custom agents: 338 tokens (0.2%)
+     ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶   ⛁ Memory files: 351 tokens (0.2%)
+     ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶   ⛁ Messages: 3.5k tokens (1.7%)
+     ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶   ⛶ Free space: 179.0k (89.5%)

@@ -1,0 +1,61 @@
+╭────────────────────────────────────────────────────────────────────────╮
+│ ✻ Welcome to Claude Code!                                              │
+│                                                                        │
+│   /help for help, /status for your current setup                       │
+│                                                                        │
+│   cwd: /Users/mark.cianfrani/Code/playground/a-more-efficient-pyright  │
+╰────────────────────────────────────────────────────────────────────────╯
+
+> add a "hello world" print statement to @main.py
+  ⎿  Read main.py (31 lines)
+
+⏺ Update(main.py)
+  ⎿  Updated main.py with 2 additions    
+       1    from typing import List, Dict
+       2    import unused_import
+       3    
+       4 +  print("Hello world")
+       5 +  
+       6    def add(a, b):
+       7        return a + b
+       8    
+  ⎿  Hook PostToolUse:Edit completed
+
+⏺ Update(main.py)
+  ⎿  Updated main.py with 3 additions and 4 removals
+       1    from typing import List, Dict
+       2 -  import unused_import
+       2    
+       3    print("Hello world")
+       4    
+     ...
+       10        return data.transform()
+       11    
+       12    def get_name() -> str:
+       13 -      return 42
+       13 +      return "42"
+       14    
+       15    def get_age() -> int:
+       16 -      return "hello"
+       16 +      return 42
+       17    
+       18    def greet(name: str) -> str:
+       19        return f"Hello {name}"
+       20    
+       21 -  result = greet(123)
+       21 +  result = greet("123")
+       22    
+       23    def example():
+       24        unused = "test"
+
+> /context 
+  ⎿  ⛁ ⛀ ⛁ ⛁ ⛁ ⛁ ⛁ ⛁ ⛀ ⛀   Context Usage
+     ⛀ ⛁ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶   claude-sonnet-4-20250514 • 19k/200k tokens (10%)
+     ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ 
+     ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶   ⛁ System prompt: 3.3k tokens (1.7%)
+     ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶   ⛁ System tools: 12.3k tokens (6.2%)
+     ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶   ⛁ MCP tools: 1.2k tokens (0.6%)
+     ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶   ⛁ Custom agents: 338 tokens (0.2%)
+     ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶   ⛁ Memory files: 351 tokens (0.2%)
+     ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶   ⛁ Messages: 1.6k tokens (0.8%)
+     ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶   ⛶ Free space: 180.8k (90.4%)

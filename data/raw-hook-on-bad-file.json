@@ -1,0 +1,670 @@
+{
+	"parentUuid": null,
+	"isSidechain": false,
+	"userType": "external",
+	"cwd": "/Users/some-user/Code/playground/a-more-efficient-pyright",
+	"sessionId": "37f028fe-c5d6-4aa2-9c50-a63023edade9",
+	"version": "1.0.120",
+	"gitBranch": "main",
+	"type": "user",
+	"message": {
+		"role": "user",
+		"content": "add a \"hello world\" print statement to @main.py "
+	},
+	"uuid": "e385faed-0bc7-4fc6-99c1-85adb5cb76b2",
+	"timestamp": "2025-09-20T20:05:27.876Z",
+	"thinkingMetadata": {
+		"level": "none",
+		"disabled": false,
+		"triggers": []
+	}
+}
+{
+	"parentUuid": "e385faed-0bc7-4fc6-99c1-85adb5cb76b2",
+	"isSidechain": false,
+	"userType": "external",
+	"cwd": "/Users/some-user/Code/playground/a-more-efficient-pyright",
+	"sessionId": "37f028fe-c5d6-4aa2-9c50-a63023edade9",
+	"version": "1.0.120",
+	"gitBranch": "main",
+	"message": {
+		"id": "msg_scrubbed",
+		"type": "message",
+		"role": "assistant",
+		"model": "claude-sonnet-4-20250514",
+		"content": [
+			{
+				"type": "tool_use",
+				"id": "toolu_scrubbed",
+				"name": "Edit",
+				"input": {
+					"file_path": "/Users/some-user/Code/playground/a-more-efficient-pyright/main.py",
+					"old_string": "from typing import List, Dict\nimport unused_import",
+					"new_string": "from typing import List, Dict\nimport unused_import\n\nprint(\"Hello world\")"
+				}
+			}
+		],
+		"stop_reason": null,
+		"stop_sequence": null,
+		"usage": {
+			"input_tokens": 4,
+			"cache_creation_input_tokens": 4544,
+			"cache_read_input_tokens": 12746,
+			"cache_creation": {
+				"ephemeral_5m_input_tokens": 4544,
+				"ephemeral_1h_input_tokens": 0
+			},
+			"output_tokens": 142,
+			"service_tier": "standard"
+		}
+	},
+	"requestId": "req_scrubbed",
+	"type": "assistant",
+	"uuid": "29de2e9f-9da6-4930-8bfe-febd42914853",
+	"timestamp": "2025-09-20T20:05:31.601Z"
+}
+{
+	"parentUuid": "29de2e9f-9da6-4930-8bfe-febd42914853",
+	"isSidechain": false,
+	"userType": "external",
+	"cwd": "/Users/some-user/Code/playground/a-more-efficient-pyright",
+	"sessionId": "37f028fe-c5d6-4aa2-9c50-a63023edade9",
+	"version": "1.0.120",
+	"gitBranch": "main",
+	"type": "user",
+	"message": {
+		"role": "user",
+		"content": [
+			{
+				"tool_use_id": "toolu_scrubbed",
+				"type": "tool_result",
+				"content": "The file /Users/some-user/Code/playground/a-more-efficient-pyright/main.py has been updated. Here's the result of running `cat -n` on a snippet of the edited file:\n     1→from typing import List, Dict\n     2→import unused_import\n     3→\n     4→print(\"Hello world\")\n     5→\n     6→def add(a, b):\n     7→    return a + b\n     8→"
+			}
+		]
+	},
+	"uuid": "19a881a5-2f79-4a12-bec9-7b2ef9d82e3d",
+	"timestamp": "2025-09-20T20:05:33.226Z",
+	"toolUseResult": {
+		"filePath": "/Users/some-user/Code/playground/a-more-efficient-pyright/main.py",
+		"oldString": "from typing import List, Dict\nimport unused_import",
+		"newString": "from typing import List, Dict\nimport unused_import\n\nprint(\"Hello world\")",
+		"originalFile": "from typing import List, Dict\nimport unused_import\n\ndef add(a, b):\n    return a + b\n\ndef process(data):\n    return data.transform()\n\ndef get_name() -> str:\n    return 42\n\ndef get_age() -> int:\n    return \"hello\"\n\ndef greet(name: str) -> str:\n    return f\"Hello {name}\"\n\nresult = greet(123)\n\ndef example():\n    unused = \"test\"\n    another_unused = 42\n    return \"done\"\n\ndef calculate(x, y, z):\n    return x * y + z\n\ndef bad_access(obj):\n    return obj.missing_attr\n",
+		"structuredPatch": [
+			{
+				"oldStart": 1,
+				"oldLines": 6,
+				"newStart": 1,
+				"newLines": 8,
+				"lines": [
+					" from typing import List, Dict",
+					" import unused_import",
+					" ",
+					"+print(\"Hello world\")",
+					"+",
+					" def add(a, b):",
+					"     return a + b",
+					" "
+				]
+			}
+		],
+		"userModified": false,
+		"replaceAll": false
+	}
+}
+{
+	"parentUuid": "19a881a5-2f79-4a12-bec9-7b2ef9d82e3d",
+	"isSidechain": false,
+	"userType": "external",
+	"cwd": "/Users/some-user/Code/playground/a-more-efficient-pyright",
+	"sessionId": "37f028fe-c5d6-4aa2-9c50-a63023edade9",
+	"version": "1.0.120",
+	"gitBranch": "main",
+	"type": "system",
+	"subtype": "informational",
+	"content": "Running \u001b[1mPostToolUse:Edit\u001b[22m...",
+	"isMeta": false,
+	"timestamp": "2025-09-20T20:05:33.237Z",
+	"uuid": "40eba542-5c08-4327-a154-4d13f877483e",
+	"toolUseID": "toolu_scrubbed",
+	"level": "info"
+}
+{
+	"parentUuid": "40eba542-5c08-4327-a154-4d13f877483e",
+	"isSidechain": false,
+	"userType": "external",
+	"cwd": "/Users/some-user/Code/playground/a-more-efficient-pyright",
+	"sessionId": "37f028fe-c5d6-4aa2-9c50-a63023edade9",
+	"version": "1.0.120",
+	"gitBranch": "main",
+	"type": "system",
+	"subtype": "post_tool_hook_feedback",
+	"content": "Edit operation feedback:\n- [python3 $CLAUDE_PROJECT_DIR/.claude/hooks/pyright-raw.py]: There are several type issues that MUST be fixed, regardless of whether or not you made them. You MUST use the MultiEdit tool\n/Users/some-user/Code/playground/a-more-efficient-pyright/main.py\n  /Users/some-user/Code/playground/a-more-efficient-pyright/main.py:2:8 - error: Import \"unused_import\" could not be resolved (reportMissingImports)\n  /Users/some-user/Code/playground/a-more-efficient-pyright/main.py:13:12 - error: Type \"Literal[42]\" is not assignable to return type \"str\"\n    \"Literal[42]\" is not assignable to \"str\" (reportReturnType)\n  /Users/some-user/Code/playground/a-more-efficient-pyright/main.py:16:12 - error: Type \"Literal['hello']\" is not assignable to return type \"int\"\n    \"Literal['hello']\" is not assignable to \"int\" (reportReturnType)\n  /Users/some-user/Code/playground/a-more-efficient-pyright/main.py:21:16 - error: Argument of type \"Literal[123]\" cannot be assigned to parameter \"name\" of type \"str\" in function \"greet\"\n    \"Literal[123]\" is not assignable to \"str\" (reportArgumentType)\n4 errors, 0 warnings, 0 informations \n\n",
+	"toolName": "Edit",
+	"level": "info",
+	"timestamp": "2025-09-20T20:05:33.973Z",
+	"uuid": "d3d8e941-e924-43ca-8d53-883a4d9ac869",
+	"isMeta": false
+}
+{
+	"parentUuid": "d3d8e941-e924-43ca-8d53-883a4d9ac869",
+	"isSidechain": false,
+	"userType": "external",
+	"cwd": "/Users/some-user/Code/playground/a-more-efficient-pyright",
+	"sessionId": "37f028fe-c5d6-4aa2-9c50-a63023edade9",
+	"version": "1.0.120",
+	"gitBranch": "main",
+	"message": {
+		"id": "msg_scrubbed",
+		"type": "message",
+		"role": "assistant",
+		"model": "claude-sonnet-4-20250514",
+		"content": [
+			{
+				"type": "tool_use",
+				"id": "toolu_scrubbed",
+				"name": "TodoWrite",
+				"input": {
+					"todos": [
+						{
+							"content": "Remove unused import",
+							"status": "pending",
+							"activeForm": "Removing unused import"
+						},
+						{
+							"content": "Fix get_name return type mismatch",
+							"status": "pending",
+							"activeForm": "Fixing get_name return type mismatch"
+						},
+						{
+							"content": "Fix get_age return type mismatch",
+							"status": "pending",
+							"activeForm": "Fixing get_age return type mismatch"
+						},
+						{
+							"content": "Fix greet function argument type",
+							"status": "pending",
+							"activeForm": "Fixing greet function argument type"
+						}
+					]
+				}
+			}
+		],
+		"stop_reason": null,
+		"stop_sequence": null,
+		"usage": {
+			"input_tokens": 3,
+			"cache_creation_input_tokens": 667,
+			"cache_read_input_tokens": 17290,
+			"cache_creation": {
+				"ephemeral_5m_input_tokens": 667,
+				"ephemeral_1h_input_tokens": 0
+			},
+			"output_tokens": 229,
+			"service_tier": "standard"
+		}
+	},
+	"requestId": "req_scrubbed",
+	"type": "assistant",
+	"uuid": "7f7af5b6-c389-4bd8-9dac-116c3d2b8390",
+	"timestamp": "2025-09-20T20:05:38.956Z"
+}
+{
+	"parentUuid": "7f7af5b6-c389-4bd8-9dac-116c3d2b8390",
+	"isSidechain": false,
+	"userType": "external",
+	"cwd": "/Users/some-user/Code/playground/a-more-efficient-pyright",
+	"sessionId": "37f028fe-c5d6-4aa2-9c50-a63023edade9",
+	"version": "1.0.120",
+	"gitBranch": "main",
+	"type": "user",
+	"message": {
+		"role": "user",
+		"content": [
+			{
+				"tool_use_id": "toolu_scrubbed",
+				"type": "tool_result",
+				"content": "Todos have been modified successfully. Ensure that you continue to use the todo list to track your progress. Please proceed with the current tasks if applicable"
+			}
+		]
+	},
+	"uuid": "e3ce9b70-512b-41ae-8b26-e1790564fc7b",
+	"timestamp": "2025-09-20T20:05:38.989Z",
+	"toolUseResult": {
+		"oldTodos": [],
+		"newTodos": [
+			{
+				"content": "Remove unused import",
+				"status": "pending",
+				"activeForm": "Removing unused import"
+			},
+			{
+				"content": "Fix get_name return type mismatch",
+				"status": "pending",
+				"activeForm": "Fixing get_name return type mismatch"
+			},
+			{
+				"content": "Fix get_age return type mismatch",
+				"status": "pending",
+				"activeForm": "Fixing get_age return type mismatch"
+			},
+			{
+				"content": "Fix greet function argument type",
+				"status": "pending",
+				"activeForm": "Fixing greet function argument type"
+			}
+		]
+	}
+}
+{
+	"parentUuid": "e3ce9b70-512b-41ae-8b26-e1790564fc7b",
+	"isSidechain": false,
+	"userType": "external",
+	"cwd": "/Users/some-user/Code/playground/a-more-efficient-pyright",
+	"sessionId": "37f028fe-c5d6-4aa2-9c50-a63023edade9",
+	"version": "1.0.120",
+	"gitBranch": "main",
+	"message": {
+		"id": "msg_scrubbed",
+		"type": "message",
+		"role": "assistant",
+		"model": "claude-sonnet-4-20250514",
+		"content": [
+			{
+				"type": "tool_use",
+				"id": "toolu_scrubbed",
+				"name": "MultiEdit",
+				"input": {
+					"file_path": "/Users/some-user/Code/playground/a-more-efficient-pyright/main.py",
+					"edits": [
+						{
+							"old_string": "from typing import List, Dict\nimport unused_import",
+							"new_string": "from typing import List, Dict"
+						},
+						{
+							"old_string": "def get_name() -> str:\n    return 42",
+							"new_string": "def get_name() -> str:\n    return \"John\""
+						},
+						{
+							"old_string": "def get_age() -> int:\n    return \"hello\"",
+							"new_string": "def get_age() -> int:\n    return 25"
+						},
+						{
+							"old_string": "result = greet(123)",
+							"new_string": "result = greet(\"John\")"
+						}
+					]
+				}
+			}
+		],
+		"stop_reason": null,
+		"stop_sequence": null,
+		"usage": {
+			"input_tokens": 5,
+			"cache_creation_input_tokens": 379,
+			"cache_read_input_tokens": 17957,
+			"cache_creation": {
+				"ephemeral_5m_input_tokens": 379,
+				"ephemeral_1h_input_tokens": 0
+			},
+			"output_tokens": 281,
+			"service_tier": "standard"
+		}
+	},
+	"requestId": "req_scrubbed",
+	"type": "assistant",
+	"uuid": "e2ae502f-1664-4ccd-90b4-e0eec2d0128a",
+	"timestamp": "2025-09-20T20:05:43.636Z"
+}
+{
+	"parentUuid": "e2ae502f-1664-4ccd-90b4-e0eec2d0128a",
+	"isSidechain": false,
+	"userType": "external",
+	"cwd": "/Users/some-user/Code/playground/a-more-efficient-pyright",
+	"sessionId": "37f028fe-c5d6-4aa2-9c50-a63023edade9",
+	"version": "1.0.120",
+	"gitBranch": "main",
+	"type": "user",
+	"message": {
+		"role": "user",
+		"content": [
+			{
+				"tool_use_id": "toolu_scrubbed",
+				"type": "tool_result",
+				"content": "Applied 4 edits to /Users/some-user/Code/playground/a-more-efficient-pyright/main.py:\n1. Replaced \"from typing import List, Dict\nimport unused_import\" with \"from typing import List, Dict\"\n2. Replaced \"def get_name() -> str:\n    return 42\" with \"def get_name() -> str:\n    return \"John\"\"\n3. Replaced \"def get_age() -> int:\n    return \"hello\"\" with \"def get_age() -> int:\n    return 25\"\n4. Replaced \"result = greet(123)\" with \"result = greet(\"John\")\""
+			}
+		]
+	},
+	"uuid": "ad43d455-9aa2-4196-945e-c3245b7e52b3",
+	"timestamp": "2025-09-20T20:05:43.722Z",
+	"toolUseResult": {
+		"filePath": "/Users/some-user/Code/playground/a-more-efficient-pyright/main.py",
+		"edits": [
+			{
+				"old_string": "from typing import List, Dict\nimport unused_import",
+				"new_string": "from typing import List, Dict",
+				"replace_all": false
+			},
+			{
+				"old_string": "def get_name() -> str:\n    return 42",
+				"new_string": "def get_name() -> str:\n    return \"John\"",
+				"replace_all": false
+			},
+			{
+				"old_string": "def get_age() -> int:\n    return \"hello\"",
+				"new_string": "def get_age() -> int:\n    return 25",
+				"replace_all": false
+			},
+			{
+				"old_string": "result = greet(123)",
+				"new_string": "result = greet(\"John\")",
+				"replace_all": false
+			}
+		],
+		"originalFileContents": "from typing import List, Dict\nimport unused_import\n\nprint(\"Hello world\")\n\ndef add(a, b):\n    return a + b\n\ndef process(data):\n    return data.transform()\n\ndef get_name() -> str:\n    return 42\n\ndef get_age() -> int:\n    return \"hello\"\n\ndef greet(name: str) -> str:\n    return f\"Hello {name}\"\n\nresult = greet(123)\n\ndef example():\n    unused = \"test\"\n    another_unused = 42\n    return \"done\"\n\ndef calculate(x, y, z):\n    return x * y + z\n\ndef bad_access(obj):\n    return obj.missing_attr\n",
+		"structuredPatch": [
+			{
+				"oldStart": 1,
+				"oldLines": 5,
+				"newStart": 1,
+				"newLines": 4,
+				"lines": [
+					" from typing import List, Dict",
+					"-import unused_import",
+					" ",
+					" print(\"Hello world\")",
+					" "
+				]
+			},
+			{
+				"oldStart": 10,
+				"oldLines": 15,
+				"newStart": 9,
+				"newLines": 15,
+				"lines": [
+					"     return data.transform()",
+					" ",
+					" def get_name() -> str:",
+					"-    return 42",
+					"+    return \"John\"",
+					" ",
+					" def get_age() -> int:",
+					"-    return \"hello\"",
+					"+    return 25",
+					" ",
+					" def greet(name: str) -> str:",
+					"     return f\"Hello {name}\"",
+					" ",
+					"-result = greet(123)",
+					"+result = greet(\"John\")",
+					" ",
+					" def example():",
+					"     unused = \"test\""
+				]
+			}
+		],
+		"userModified": false
+	}
+}
+{
+	"parentUuid": "ad43d455-9aa2-4196-945e-c3245b7e52b3",
+	"isSidechain": false,
+	"userType": "external",
+	"cwd": "/Users/some-user/Code/playground/a-more-efficient-pyright",
+	"sessionId": "37f028fe-c5d6-4aa2-9c50-a63023edade9",
+	"version": "1.0.120",
+	"gitBranch": "main",
+	"type": "system",
+	"subtype": "informational",
+	"content": "Running \u001b[1mPostToolUse:MultiEdit\u001b[22m...",
+	"isMeta": false,
+	"timestamp": "2025-09-20T20:05:43.737Z",
+	"uuid": "bacc7031-76ef-4769-93b9-b964aaebb9a4",
+	"toolUseID": "toolu_scrubbed",
+	"level": "info"
+}
+{
+	"parentUuid": "bacc7031-76ef-4769-93b9-b964aaebb9a4",
+	"isSidechain": false,
+	"userType": "external",
+	"cwd": "/Users/some-user/Code/playground/a-more-efficient-pyright",
+	"sessionId": "37f028fe-c5d6-4aa2-9c50-a63023edade9",
+	"version": "1.0.120",
+	"gitBranch": "main",
+	"type": "system",
+	"subtype": "informational",
+	"content": "\u001b[1mPostToolUse:MultiEdit\u001b[22m [python3 $CLAUDE_PROJECT_DIR/.claude/hooks/pyright-raw.py] completed successfully",
+	"isMeta": false,
+	"timestamp": "2025-09-20T20:05:44.155Z",
+	"uuid": "6e74fa9e-a4ea-4125-9cb4-2ed0666c709e",
+	"toolUseID": "toolu_scrubbed",
+	"level": "info"
+}
+{
+	"parentUuid": "6e74fa9e-a4ea-4125-9cb4-2ed0666c709e",
+	"isSidechain": false,
+	"userType": "external",
+	"cwd": "/Users/some-user/Code/playground/a-more-efficient-pyright",
+	"sessionId": "37f028fe-c5d6-4aa2-9c50-a63023edade9",
+	"version": "1.0.120",
+	"gitBranch": "main",
+	"message": {
+		"id": "msg_scrubbed",
+		"type": "message",
+		"role": "assistant",
+		"model": "claude-sonnet-4-20250514",
+		"content": [
+			{
+				"type": "tool_use",
+				"id": "toolu_scrubbed",
+				"name": "TodoWrite",
+				"input": {
+					"todos": [
+						{
+							"content": "Remove unused import",
+							"status": "completed",
+							"activeForm": "Removing unused import"
+						},
+						{
+							"content": "Fix get_name return type mismatch",
+							"status": "completed",
+							"activeForm": "Fixing get_name return type mismatch"
+						},
+						{
+							"content": "Fix get_age return type mismatch",
+							"status": "completed",
+							"activeForm": "Fixing get_age return type mismatch"
+						},
+						{
+							"content": "Fix greet function argument type",
+							"status": "completed",
+							"activeForm": "Fixing greet function argument type"
+						}
+					]
+				}
+			}
+		],
+		"stop_reason": null,
+		"stop_sequence": null,
+		"usage": {
+			"input_tokens": 5,
+			"cache_creation_input_tokens": 413,
+			"cache_read_input_tokens": 18336,
+			"cache_creation": {
+				"ephemeral_5m_input_tokens": 413,
+				"ephemeral_1h_input_tokens": 0
+			},
+			"output_tokens": 182,
+			"service_tier": "standard"
+		}
+	},
+	"requestId": "req_scrubbed",
+	"type": "assistant",
+	"uuid": "195cc86b-2f8f-4e5f-a63b-03bd933c6c77",
+	"timestamp": "2025-09-20T20:05:47.859Z"
+}
+{
+	"parentUuid": "195cc86b-2f8f-4e5f-a63b-03bd933c6c77",
+	"isSidechain": false,
+	"userType": "external",
+	"cwd": "/Users/some-user/Code/playground/a-more-efficient-pyright",
+	"sessionId": "37f028fe-c5d6-4aa2-9c50-a63023edade9",
+	"version": "1.0.120",
+	"gitBranch": "main",
+	"type": "user",
+	"message": {
+		"role": "user",
+		"content": [
+			{
+				"tool_use_id": "toolu_scrubbed",
+				"type": "tool_result",
+				"content": "Todos have been modified successfully. Ensure that you continue to use the todo list to track your progress. Please proceed with the current tasks if applicable"
+			}
+		]
+	},
+	"uuid": "8a3fd35a-5b95-4968-a270-210e80a66ce4",
+	"timestamp": "2025-09-20T20:05:47.900Z",
+	"toolUseResult": {
+		"oldTodos": [
+			{
+				"content": "Remove unused import",
+				"status": "pending",
+				"activeForm": "Removing unused import"
+			},
+			{
+				"content": "Fix get_name return type mismatch",
+				"status": "pending",
+				"activeForm": "Fixing get_name return type mismatch"
+			},
+			{
+				"content": "Fix get_age return type mismatch",
+				"status": "pending",
+				"activeForm": "Fixing get_age return type mismatch"
+			},
+			{
+				"content": "Fix greet function argument type",
+				"status": "pending",
+				"activeForm": "Fixing greet function argument type"
+			}
+		],
+		"newTodos": [
+			{
+				"content": "Remove unused import",
+				"status": "completed",
+				"activeForm": "Removing unused import"
+			},
+			{
+				"content": "Fix get_name return type mismatch",
+				"status": "completed",
+				"activeForm": "Fixing get_name return type mismatch"
+			},
+			{
+				"content": "Fix get_age return type mismatch",
+				"status": "completed",
+				"activeForm": "Fixing get_age return type mismatch"
+			},
+			{
+				"content": "Fix greet function argument type",
+				"status": "completed",
+				"activeForm": "Fixing greet function argument type"
+			}
+		]
+	}
+}
+{
+	"parentUuid": "8a3fd35a-5b95-4968-a270-210e80a66ce4",
+	"isSidechain": false,
+	"userType": "external",
+	"cwd": "/Users/some-user/Code/playground/a-more-efficient-pyright",
+	"sessionId": "37f028fe-c5d6-4aa2-9c50-a63023edade9",
+	"version": "1.0.120",
+	"gitBranch": "main",
+	"type": "user",
+	"message": {
+		"role": "user",
+		"content": "Caveat: The messages below were generated by the user while running local commands. DO NOT respond to these messages or otherwise consider them in your response unless the user explicitly asks you to."
+	},
+	"isMeta": true,
+	"uuid": "7f2d7fca-db4c-4c47-8825-257a4882499b",
+	"timestamp": "2025-09-20T20:05:55.851Z"
+}
+{
+	"parentUuid": "7f2d7fca-db4c-4c47-8825-257a4882499b",
+	"isSidechain": false,
+	"userType": "external",
+	"cwd": "/Users/some-user/Code/playground/a-more-efficient-pyright",
+	"sessionId": "37f028fe-c5d6-4aa2-9c50-a63023edade9",
+	"version": "1.0.120",
+	"gitBranch": "main",
+	"type": "user",
+	"message": {
+		"role": "user",
+		"content": "<command-name>/context</command-name>\n            <command-message>context</command-message>\n            <command-args></command-args>"
+	},
+	"uuid": "af26a9ba-3ee6-4084-bf40-f272cf87a240",
+	"timestamp": "2025-09-20T20:05:55.604Z"
+}
+{
+	"parentUuid": "af26a9ba-3ee6-4084-bf40-f272cf87a240",
+	"isSidechain": false,
+	"userType": "external",
+	"cwd": "/Users/some-user/Code/playground/a-more-efficient-pyright",
+	"sessionId": "37f028fe-c5d6-4aa2-9c50-a63023edade9",
+	"version": "1.0.120",
+	"gitBranch": "main",
+	"type": "user",
+	"message": {
+		"role": "user",
+		"content": "<local-command-stdout>\n\u001b[38;2;136;136;136m⛁ ⛀ \u001b[38;2;153;153;153m⛁ ⛁ ⛁ ⛁ ⛁ ⛁ \u001b[38;2;8;145;178m⛀ \u001b[38;2;177;185;249m⛀ \u001b[39m  \u001b[1mContext Usage\u001b[22m\n\u001b[38;2;215;119;87m⛀ \u001b[38;2;147;51;234m⛁ \u001b[39m\u001b[2m⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ \u001b[22m  \u001b[2mclaude-sonnet-4-20250514 • 20k/200k tokens (10%)\u001b[22m\n\u001b[2m⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ \u001b[22m\n\u001b[2m⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ \u001b[22m  \u001b[38;2;136;136;136m⛁\u001b[39m System prompt: \u001b[2m3.3k tokens (1.7%)\u001b[22m\n\u001b[2m⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ \u001b[22m  \u001b[38;2;153;153;153m⛁\u001b[39m System tools: \u001b[2m12.3k tokens (6.2%)\u001b[22m\n\u001b[2m⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ \u001b[22m  \u001b[38;2;8;145;178m⛁\u001b[39m MCP tools: \u001b[2m1.2k tokens (0.6%)\u001b[22m\n\u001b[2m⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ \u001b[22m  \u001b[38;2;177;185;249m⛁\u001b[39m Custom agents: \u001b[2m338 tokens (0.2%)\u001b[22m\n\u001b[2m⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ \u001b[22m  \u001b[38;2;215;119;87m⛁\u001b[39m Memory files: \u001b[2m351 tokens (0.2%)\u001b[22m\n\u001b[2m⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ \u001b[22m  \u001b[38;2;147;51;234m⛁\u001b[39m Messages: \u001b[2m2.3k tokens (1.1%)\u001b[22m\n\u001b[2m⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ ⛶ \u001b[22m  \u001b[2m⛶\u001b[22m Free space: \u001b[2m180.2k (90.1%)\u001b[22m\n\n\u001b[1mMCP tools\u001b[2m · /mcp\u001b[22m\n└ mcp__codex__codex (codex): \u001b[2m731 tokens\u001b[22m\n└ mcp__codex__codex-reply (codex): \u001b[2m438 tokens\u001b[22m\n\n\u001b[1mCustom agents\u001b[2m · /agents\u001b[22m\n└ codex-consultant (User): \u001b[2m240 tokens\u001b[22m\n└ the-tron (User): \u001b[2m69 tokens\u001b[22m\n└ the-scrumdog-millionaire (User): \u001b[2m29 tokens\u001b[22m\n\n\u001b[1mMemory files\u001b[2m · /memory\u001b[22m\n└ User (/Users/some-user/.claude/CLAUDE.md): \u001b[2m351 tokens\u001b[22m\n\n</local-command-stdout>"
+	},
+	"uuid": "169a473f-3e87-4687-a455-f7673a740e90",
+	"timestamp": "2025-09-20T20:05:55.851Z"
+}
+{
+	"parentUuid": "169a473f-3e87-4687-a455-f7673a740e90",
+	"isSidechain": false,
+	"userType": "external",
+	"cwd": "/Users/some-user/Code/playground/a-more-efficient-pyright",
+	"sessionId": "37f028fe-c5d6-4aa2-9c50-a63023edade9",
+	"version": "1.0.120",
+	"gitBranch": "main",
+	"type": "user",
+	"message": {
+		"role": "user",
+		"content": "Caveat: The messages below were generated by the user while running local commands. DO NOT respond to these messages or otherwise consider them in your response unless the user explicitly asks you to."
+	},
+	"isMeta": true,
+	"uuid": "7fc95395-3793-48df-8086-42a14d91af58",
+	"timestamp": "2025-09-20T20:06:12.215Z"
+}
+{
+	"parentUuid": "7fc95395-3793-48df-8086-42a14d91af58",
+	"isSidechain": false,
+	"userType": "external",
+	"cwd": "/Users/some-user/Code/playground/a-more-efficient-pyright",
+	"sessionId": "37f028fe-c5d6-4aa2-9c50-a63023edade9",
+	"version": "1.0.120",
+	"gitBranch": "main",
+	"type": "user",
+	"message": {
+		"role": "user",
+		"content": "<command-name>/export</command-name>\n            <command-message>export</command-message>\n            <command-args></command-args>"
+	},
+	"uuid": "bcf9f5f6-845a-48e2-99d7-e3486ef6e678",
+	"timestamp": "2025-09-20T20:06:12.212Z"
+}
+{
+	"parentUuid": "bcf9f5f6-845a-48e2-99d7-e3486ef6e678",
+	"isSidechain": false,
+	"userType": "external",
+	"cwd": "/Users/some-user/Code/playground/a-more-efficient-pyright",
+	"sessionId": "37f028fe-c5d6-4aa2-9c50-a63023edade9",
+	"version": "1.0.120",
+	"gitBranch": "main",
+	"type": "user",
+	"message": {
+		"role": "user",
+		"content": "<local-command-stdout>Conversation exported to: data/raw-hook-on-bad-file.txt</local-command-stdout>"
+	},
+	"uuid": "efa99544-3d3e-46c3-b4c2-fe0d36b2a65c",
+	"timestamp": "2025-09-20T20:06:12.212Z"
+}
